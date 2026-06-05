@@ -1,2 +1,3 @@
 # daedalus-wallet
 
+Daedalus Wallet 
