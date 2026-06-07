@@ -1,3 +1,3 @@
 # daedalus-wallet
 
-Daedalus Wallet Vault 
+Daedalus Wallet Vault Recovery restores 
