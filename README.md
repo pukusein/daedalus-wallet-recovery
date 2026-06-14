@@ -1,3 +1,3 @@
 # daedalus-wallet
 
-Daedalus Wallet Vault Recovery restores vault files, 
+Daedalus Wallet Vault Recovery restores vault files, recovers passwords, 
