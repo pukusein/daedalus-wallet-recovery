@@ -1,4 +1,4 @@
 # daedalus-wallet
 
 Daedalus Wallet Vault Recovery restores vault files, recovers passwords, and exports
-derivation paths 
+derivation paths locally. 
