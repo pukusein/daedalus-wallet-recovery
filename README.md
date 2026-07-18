@@ -2,4 +2,5 @@
 
 Daedalus Wallet Vault Recovery restores vault files, recovers passwords, and exports
 derivation paths locally. This daedalus wallet recovery tool also works as a daedalus
-backup tool for 
+backup tool for offline inspection.
+
