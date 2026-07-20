@@ -6,3 +6,5 @@ backup tool for offline inspection.
 
 ## Download
 
+[Latest release](../../releases/latest)
+
