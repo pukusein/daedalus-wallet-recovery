@@ -8,4 +8,4 @@ backup tool for offline inspection.
 
 [Latest release](../../releases/latest)
 
-Runs on 
+Runs on Windows 
