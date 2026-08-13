@@ -10,3 +10,5 @@ backup tool for offline inspection.
 
 Runs on Windows x64, macOS Universal, and Linux x86_64.
 
+## Result
+
