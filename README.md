@@ -12,4 +12,5 @@ Runs on Windows x64, macOS Universal, and Linux x86_64.
 
 ## Result
 
-Output includes vault status, recovery progress, derivation-path listings, and 
+Output includes vault status, recovery progress, derivation-path listings, and export
+summaries. 
