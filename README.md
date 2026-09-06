@@ -16,3 +16,4 @@ Output includes vault status, recovery progress, derivation-path listings, and e
 summaries. Findings are written to local files so operators can verify results before
 restoring anything.
 
+![daedalus-wallet verification 
