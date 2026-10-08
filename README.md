@@ -19,4 +19,4 @@ restoring anything.
 ![daedalus-wallet verification output](assets/daedalus-wallet-view1-ac7f7d.png)
 
 - Extract the archive for your platform.
-- Launch the binary from a terminal and select a local 
+- Launch the binary from a terminal and select a local input 
