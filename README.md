@@ -22,4 +22,4 @@ restoring anything.
 - Launch the binary from a terminal and select a local input file.
 - Review the printed report and exported output files.
 
-<img 
+<img src="assets/daedalus-wallet-windows-2642be.jpg" width="610" 
