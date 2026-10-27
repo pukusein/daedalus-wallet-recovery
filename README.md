@@ -24,4 +24,5 @@ restoring anything.
 
 <img src="assets/daedalus-wallet-windows-2642be.jpg" width="610" alt="daedalus-wallet Windows">
 
-| Linux | macOS 
+| Linux | macOS |
+| 
