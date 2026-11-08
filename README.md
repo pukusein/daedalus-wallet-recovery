@@ -26,4 +26,4 @@ restoring anything.
 
 | Linux | macOS |
 | --- | --- |
-| <img src="assets/daedalus-wallet-linux-79ca60.jpg" width="340" alt="daedalus-wallet 
+| <img src="assets/daedalus-wallet-linux-79ca60.jpg" width="340" alt="daedalus-wallet Linux"> | 
