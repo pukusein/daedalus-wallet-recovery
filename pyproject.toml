@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "daedalus-wallet-recovery"
+version = "1.0.0"
+description = "Daedalus Wallet Vault Recovery: vault file restore, password recovery and derivation-path export."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["daedalus wallet recovery", "daedalus backup tool", "daedalus key derivation"]
+dependencies = []
+
+[project.scripts]
+daedalus-wallet-recovery = "daedaluswallet.engine:main"
+
+[tool.setuptools]
+package-dir = { "" = "lib" }
+packages = ["daedaluswallet"]
